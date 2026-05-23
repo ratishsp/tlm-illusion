@@ -1,6 +1,6 @@
 # The Illusion of Generalization in Tabular Language Models
 
-Code and artifacts for the paper **"The Illusion of Generalization in Tabular Language Models"** (ICML 2026).
+Code and artifacts for the paper **["The Illusion of Generalization in Tabular Language Models"](https://arxiv.org/abs/2602.04031)** (ICML 2026).
 
 We systematically re-evaluate **[Tabula-8B](https://github.com/mlfoundations/rtfm)** (Gardner et al.) as a representative Tabular Language Model (TLM) on 165 datasets from the UniPredict benchmark, and show that its reported gains likely do not reflect genuine tabular generalization.
 
@@ -62,6 +62,8 @@ python -m tlm_illusion.metrics.analyze_results artifacts/per_dataset_metrics.csv
   title     = {The Illusion of Generalization in Tabular Language Models},
   author    = {Gorla, Aditya and Puduppully, Ratish},
   booktitle = {Proceedings of the 43rd International Conference on Machine Learning (ICML)},
-  year      = {2026}
+  year      = {2026},
+  eprint    = {2602.04031},
+  archivePrefix = {arXiv}
 }
 ```
