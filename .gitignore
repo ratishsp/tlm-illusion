@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Model weights / checkpoints (host on HuggingFace, not git)
+*.safetensors
+*.bin
+*.pt
+*.ckpt
+checkpoints/
+outputs/
+
+# Large data (download via scripts; not committed)
+data/
+*.parquet
+temp_*/
+
+# Predictions / run outputs (regenerated)
+*.pred.jsonl
+
+# Logs
+*.log
+wandb/
+logs/
